@@ -1,0 +1,13 @@
+{
+  "domain": "rpc_shutdown",
+  "name": "RPC Shutdown",
+  "categories": ["computers_network"],
+  "codeowners": ["@benjamin5896"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/benjamin5896/hass-rpc-shutdown",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/benjamin5896/hass-rpc-shutdown/issues",
+  "requirements": ["impacket>=0.11.0"],
+  "version": "1.0.0"
+}

@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add RPC Shutdown target",
+        "description": "Set up a Windows PC to shut down remotely over WMI/DCOM. This creates a device with a single push-button entity.",
+        "data": {
+          "name": "Name",
+          "host": "IP Address",
+          "username": "Username",
+          "password": "Password",
+          "message": "Message",
+          "timeout": "Timeout"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to that IP address. Check it's powered on, reachable, and that WMI/DCOM firewall rules are open.",
+      "invalid_auth": "Credentials were rejected. Check the username and password.",
+      "unknown": "Unexpected error - check the Home Assistant log for details."
+    },
+    "abort": {
+      "already_configured": "A target with this IP address is already configured."
+    }
+  }
+}
